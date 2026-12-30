@@ -17,6 +17,9 @@ body {
     border: 1px solid #493023;
     border-radius: 8px;
     text-align: center;
+	position:sticky;
+	top:1%;
+	z-index:1;
 }
 
 .logo {
