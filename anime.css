@@ -1,0 +1,304 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #171412;
+    color: white;
+}
+
+.main-header {
+    width: 90%;
+    margin: 25px auto;
+    padding: 20px 30px;
+    background-color: #241B17;
+    border: 1px solid #493023;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.logo {
+    display: inline-block;
+    font-size: 25px;
+    color: #F47721;
+    margin-right: 55px;
+}
+
+.logo span {
+    color: white;
+}
+
+nav {
+    display: inline-block;
+}
+
+nav a {
+    color: #E8D8CB;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: #F47721;
+}
+
+.hero {
+    width: 90%;
+    margin: auto;
+    padding: 110px 55px;
+    background-image: url("https://cindori.com/images/blog/backdrop/naruto/uzumaki-naruto-jrdws5.webp");
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    border: 1px solid #65391F;
+    position: relative;
+}
+
+.hero-content {
+    width: 55%;
+}
+
+.sub-heading,
+.section-label {
+    color: #F47721;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #F47721;
+}
+
+.hero-description {
+    color: #D2C4B9;
+    font-size: 15px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: #F47721;
+    color: white;
+    text-decoration: none;
+    padding: 14px 24px;
+    margin-top: 20px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.explore-btn:hover {
+    background-color: #C94C13;
+}
+
+.hero-number {
+    position: absolute;
+    right: 35px;
+    bottom: 25px;
+    color: #F47721;
+}
+
+.about {
+    width: 75%;
+    margin: 100px auto;
+    text-align: center;
+}
+
+.about h2,
+.characters h2,
+.filter-gallery h2,
+.quotes h2 {
+    font-size: 32px;
+}
+
+.about p:last-child {
+    color: #BDB0A5;
+}
+
+.characters {
+    width: 90%;
+    margin: 90px auto;
+    text-align: center;
+}
+
+.character-container {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.character-card {
+    display: inline-block;
+    width: 200px;
+    margin: 12px;
+    padding: 12px;
+    background-color: #28201C;
+    border: 1px solid #493023;
+    border-radius: 6px;
+}
+
+.character-card img {
+    width: 100%;
+    height: 230px;
+    border-radius: 4px;
+    filter: none;
+}
+
+.naruto-filter:hover {
+    filter: saturate(150%);
+}
+
+.sasuke-filter:hover {
+    filter: contrast(140%);
+}
+
+.sakura-filter:hover {
+    filter: brightness(115%);
+}
+
+.hinata-filter:hover {
+    filter: hue-rotate(25deg);
+}
+
+.kakashi-filter:hover {
+    filter: grayscale(100%);
+}
+
+.itachi-filter:hover {
+    filter: sepia(70%);
+}
+
+.gaara-filter:hover {
+    filter: contrast(125%) saturate(130%);
+}
+
+.tsunade-filter:hover {
+    filter: brightness(110%) saturate(120%);
+}
+
+.minato-filter:hover {
+    filter: hue-rotate(15deg);
+}
+
+.character-card h3 {
+    font-size: 16px;
+    color: #F58A3C;
+}
+
+.character-card p {
+    color: #D8C8B9;
+    font-size: 12px;
+}
+
+.character-card small {
+    color: #AFA39B;
+}
+
+.character-card:hover {
+    border-color: #F47721;
+}
+
+.filter-gallery {
+    width: 90%;
+    margin: 100px auto;
+    padding: 55px 20px;
+    background-color: #241B17;
+    text-align: center;
+    border: 1px solid #493023;
+    border-radius: 8px;
+}
+
+.filter-gallery > p {
+    color: #BDB0A5;
+}
+
+.filter-container {
+    margin-top: 35px;
+}
+
+.filter-card {
+    display: inline-block;
+    width: 180px;
+    margin: 12px;
+}
+
+.filter-card img {
+    width: 100%;
+    height: 210px;
+    border-radius: 5px;
+}
+
+.filter-card h3 {
+    color: #F47721;
+    font-size: 15px;
+}
+
+.grayscale {
+    filter: grayscale(100%);
+}
+
+.sepia {
+    filter: sepia(100%);
+}
+
+.blur {
+    filter: blur(3px);
+}
+
+.invert {
+    filter: invert(100%);
+}
+
+.hue {
+    filter: hue-rotate(180deg);
+}
+
+
+.filter-card img:hover {
+    filter: none;
+}
+
+.quotes {
+    width: 90%;
+    margin: 100px auto;
+    padding: 80px 30px;
+    text-align: center;
+    background-color: #2A1C16;
+    border: 1px solid #633A26;
+    border-radius: 8px;
+}
+
+.main-quote {
+    margin: 35px auto;
+    color: #F5A05C;
+    font-size: 26px;
+}
+
+.quote-description {
+    color: #D0C0B3;
+    font-size: 14px;
+}
+
+footer {
+    padding: 45px 20px;
+    background-color: #0F0D0C;
+    text-align: center;
+}
+
+footer h2 {
+    color: #F47721;
+}
+
+footer p {
+    color: #C1B4AA;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 30px;
+    color: #77706B;
+}
