@@ -15,8 +15,12 @@ body {
 }
 
 .main-header {
-    width: 90%;
-    margin: 25px auto;
+	filter: drop-shadow(8px 8px 10px red);
+}
+
+.main-header {
+    width: 98%;
+    margin: 22px auto;
     padding: 20px 30px;
     background-color: #241B17;
     border: 1px solid #493023;
@@ -25,6 +29,7 @@ body {
 	position:sticky;
 	top:1%;
 	z-index:1;
+	opacity:0.9;
 }
 
 .logo {
