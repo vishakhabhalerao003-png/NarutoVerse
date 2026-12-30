@@ -100,13 +100,6 @@ nav a:hover {
     background-color: #C94C13;
 }
 
-.hero-number {
-    position: absolute;
-    right: 35px;
-    bottom: 25px;
-    color: #F47721;
-}
-
 .about {
     width: 75%;
     margin: 100px auto;
