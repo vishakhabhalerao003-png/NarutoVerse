@@ -47,15 +47,16 @@ nav {
     display: inline-block;
 }
 
+nav a:hover {
+	text-shadow: 2px 0px 2px red;
+	
+}
+
 nav a {
     color: #E8D8CB;
     text-decoration: none;
     margin: 0 12px;
     font-size: 13px;
-}
-
-nav a:hover {
-    color: #F47721;
 }
 
 .hero:hover {
@@ -194,6 +195,11 @@ nav a:hover {
     filter: hue-rotate(30deg);
 }
 
+.character-card h3:first-letter {
+	font-size:26px;
+	letter-spacing: 1px;
+}
+
 .character-card h3 {
     font-size: 16px;
     color: #F58A3C;
@@ -202,6 +208,7 @@ nav a:hover {
 .character-card p {
     color: #D8C8B9;
     font-size: 12px;
+	text-transform:uppercase ;
 }
 
 .character-card small {
@@ -209,7 +216,7 @@ nav a:hover {
 }
 
 .character-card:hover {
-    border-color: #F47721;
+	box-shadow: 5px 4px 8px #F47721
 }
 
 .filter-gallery {
@@ -273,13 +280,15 @@ nav a:hover {
 }
 
 .quotes {
+	box-shadow: 0 4px 8px 0 rgba(244, 117, 33, 1), 0 6px 20px 0 rgba(244, 117, 33, 1);
+}
+
+.quotes {
     width: 90%;
     margin: 100px auto;
     padding: 80px 30px;
     text-align: center;
     background-color: #2A1C16;
-    border: 1px solid #633A26;
-    border-radius: 8px;
 }
 
 .main-quote {
